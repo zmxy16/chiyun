@@ -14,6 +14,8 @@
 
 | 视频期数 | 资源或软件名 | 简介 | 网盘链接 |
 |---|---|---|---|
+| 第七期 | Mirract电脑控制iPhone | Windows镜像控制iPhone/iPad，超低延迟原生协议 | https://pan.quark.cn/s/68e236b5d272 |
+| 第六期 | OpenManager开源MT管理器 | 开源双面板文件管理器，无广告平替MT管理器 | https://pan.quark.cn/s/68e236b5d272 |
 | 第五期 | 孤情 | 1.02MB良心APP，图片视频音乐书籍影视五大专区 | https://pan.baidu.com/s/1_BicDv2FhszB4Gz1-EPZVQ?pwd=MwpQ |
 | 第四期 | LenoMusic音乐下载 | 多音源聚合搜索，FLAC无损一键下载带歌词 | https://pan.quark.cn/s/68e236b5d272 |
 | 第三期 | OpalDesk安卓桌面 | 安卓手机秒变MacOS桌面，手机当迷你主机，多窗口桌面工作站 | https://pan.quark.cn/s/68e236b5d272 |
